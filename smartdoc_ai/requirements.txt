@@ -1,0 +1,39 @@
+# ==============================================================================
+# SmartDoc AI 2.0 - Core Python Dependencies
+# ==============================================================================
+
+# --- Streamlit UI ---
+streamlit>=1.30.0
+pandas
+
+# --- Document Processing ---
+python-docx>=1.1.0
+latex2mathml
+mathml2omml
+PyPDF2
+
+# --- LangChain & Orchestration ---
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langchain-text-splitters>=0.2.0
+langgraph>=0.1.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+tenacity>=8.0.0  # For robust retries in search and LLM calls
+
+# --- RAG & Vector Store ---
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.0.3
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# --- Search & Tools ---
+ddgs>=6.0.0        # DuckDuckGo Search Library
+requests
+python-dotenv
+
+# --- AI Models & SDKs ---
+openai>=1.10.0
+zhipuai>=2.0.0
+volcengine-python-sdk[ark]
